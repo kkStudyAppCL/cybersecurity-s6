@@ -5,14 +5,15 @@
 // 1. Paste your Firebase web-app config below.  2. Put the teacher's e-mail (lower case) in ADMIN_EMAILS
 //    and in firestore.rules (they must match).
 const firebaseConfig = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  storageBucket: "PASTE_PROJECT_ID.appspot.com",
-  messagingSenderId: "PASTE_SENDER_ID",
-  appId: "PASTE_APP_ID"
+  apiKey: "AIzaSyDFbE_M5cn8y6uIsllymAdpkNxxBVk_YK4",
+  authDomain: "cybersecurity-s6.firebaseapp.com",
+  projectId: "cybersecurity-s6",
+  storageBucket: "cybersecurity-s6.firebasestorage.app",
+  messagingSenderId: "1063814781397",
+  appId: "1:1063814781397:web:9192f75156502bdaf1c55c",
+  measurementId: "G-YBBKKWKCVM"
 };
-const ADMIN_EMAILS = ["teacher@example.com"];
+const ADMIN_EMAILS = ["adminkkcampus@gmail.com"];
 // Firebase App Check (README, Part E): makes the database answer only this website.
 // Paste your reCAPTCHA v3 SITE key here (leave as is to switch App Check off).
 const APPCHECK_SITE_KEY = "PASTE_RECAPTCHA_V3_SITE_KEY";
